@@ -1,5 +1,6 @@
-Ho ten: Phuc Nguyen
+Họ và tên: Nguyễn Hồng Phúc
 MSSV: DTC235180142
-Mon hoc: Van hanh & Bao tri Phan mem (DevOps 2026)
-Lab: Lab 7 - Trien khai CI Pipeline voi Jenkins, Maven, Nexus & SonarQube
-GitHub Repo: https://github.com/dtc235180142-hash/devops-lab7-ci-demo
+Lớp: KTPM.K22B
+Môn học: Vận hành & Bảo trì Phần mềm (DevOps 2026)
+Bài nộp: Lab 7 — Triển khai CI Pipeline với Jenkins, Maven, Nexus & SonarQube
+GitHub Repository: https://github.com/dtc235180142-hash/devops-lab7-ci-demo
