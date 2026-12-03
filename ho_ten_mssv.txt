@@ -1,0 +1,5 @@
+Ho ten: Phuc Nguyen
+MSSV: DTC235180142
+Mon hoc: Van hanh & Bao tri Phan mem (DevOps 2026)
+Lab: Lab 7 - Trien khai CI Pipeline voi Jenkins, Maven, Nexus & SonarQube
+GitHub Repo: https://github.com/dtc235180142-hash/devops-lab7-ci-demo
